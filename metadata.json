@@ -1,0 +1,7 @@
+{
+  "name": "SYYED GPT",
+  "description": "A highly advanced, professional AI assistant designed for software developers, students, and engineers to analyze large codebases and debug UI/UX.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
